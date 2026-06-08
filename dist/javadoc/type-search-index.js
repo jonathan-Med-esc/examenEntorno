@@ -1,0 +1,1 @@
+typeSearchIndex = [{"p":"visitapapa","l":"ActoPapal"},{"l":"All Classes","url":"allclasses-index.html"},{"p":"visitapapa","l":"CoordinadorEvento"},{"p":"visitapapa","l":"Especialidad"},{"p":"visitapapa","l":"VisitaPapa"}]
