@@ -8,6 +8,7 @@ package visitapapa;
 /**
  *
  * @author Pacoep
+ * @author JonathanMedina
  */
 
 
